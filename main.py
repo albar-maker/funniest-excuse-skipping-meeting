@@ -36,7 +36,8 @@ def load_entry():
         text = ENTRY
     # Guard against a multi-line file: keep only the first line so
     # stdout is always exactly one line.
-    return text.splitlines()[0] if text.splitlines() else ENTRY
+    lines = text.splitlines()
+    return lines[0] if lines else ENTRY
 
 
 def main():
